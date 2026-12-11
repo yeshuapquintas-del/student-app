@@ -1,0 +1,146 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #99b8e6;
+  background-image: 
+    radial-gradient(rgba(255, 255, 255, 0.35) 1.5px, transparent 1.5px),
+    linear-gradient(135deg, #89aee0 0%, #a8c6ed 50%, #7fa5d9 100%);
+  background-size: 24px 24px, 100% 100%;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #99b8e6;
+  background-image: 
+    radial-gradient(rgba(255, 255, 255, 0.35) 1.5px, transparent 1.5px),
+    linear-gradient(135deg, #89aee0 0%, #a8c6ed 50%, #7fa5d9 100%);
+  background-size: 24px 24px, 100% 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.profile-card {
+  background-color: rgba(200, 222, 247, 0.88);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  width: 340px;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(30, 58, 95, 0.16);
+  text-align: center;
+}
+
+.profile-pic-placeholder {
+  width: 110px;
+  height: 110px;
+  background-color: #eef2f7;
+  border: 4px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-size: 55px;
+  line-height: 110px;
+  border-radius: 50%;
+  margin: 0 auto 20px auto;
+}
+
+.student-name {
+  margin: 10px 0 5px 0;
+  color: #2e4257;
+}
+
+.student-id {
+  margin: 0 0 15px 0;
+  color: #65676b;
+  font-size: 14px;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: #3d6bde;
+  margin: 15px 0;
+}
+
+.detail-item {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #333333;
+  text-align: left;
+  padding-left: 15px;
+}
+
+.edit-form {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.edit-form label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #08045e;
+}
+
+.edit-form input {
+  padding: 8px;
+  border: 1px solid #ccd0d5;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.action-btn {
+  margin-top: 15px;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 127, 255, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.2s;
+}
+
+.uploaded-pic {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.file-input {
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.edit-btn {
+  background-color: #007fff;
+}
+
+.save-btn {
+  background-color: #28a745;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 127, 255, 0.35);
+  opacity: 0.95;
+}
